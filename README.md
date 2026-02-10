@@ -24,13 +24,18 @@ A simple Java Spring Boot backend application that provides a RESTful API for ma
 
 **Note**: Visiting http://localhost:8080 directly shows Spring Boot's default "Whitelabel Error Page" — this is normal because no endpoint is mapped to the root path. Use the API endpoints below.
 
+**Live Hosted URL** (test without running locally):  
+[https://item-manager-686w.onrender.com](https://item-manager-686w.onrender.com)
 
 ## API Endpoints
 
-**Base URL**: http://localhost:8080
+**Base URL**: [https://item-manager-686w.onrender.com](https://item-manager-686w.onrender.com)
+
 
 ### POST /api/items
 Add a new item.
+
+**Example URL**: POST: https://item-manager-686w.onrender.com/api/items
 
 **Request Body** (JSON):
 ```json
@@ -58,7 +63,7 @@ If `name` or `description` is missing or empty.
 ### GET /api/items/{id}
 Retrieve an item by ID.
 
-**Example URL**: GET http://localhost:8080/api/items/1
+**Example URL**: GET https://item-manager-686w.onrender.com/api/items/1
 
 **Success Response** (200 OK):
 ```json
@@ -80,28 +85,26 @@ Recommended tools: **Postman**, **curl**, or Insomnia.
 
 **Example – Add an item** (curl):
 ```bash
-curl -X POST http://localhost:8080/api/items \
+curl -X POST https://item-manager-686w.onrender.com/api/items \
   -H "Content-Type: application/json" \
   -d '{"name":"Smartphone","description":"Latest model with 5G","price":29999.99}'
 ```
 
 **Example – Get an item** (curl):
 ```bash
-curl http://localhost:8080/api/items/1
+curl https://item-manager-686w.onrender.com/api/items/1
 ```
 
 ## Implementation Details
 - **Storage**: In-memory ArrayList (non-persistent — data is lost when the application restarts)
 - **ID Generation**: Auto-incrementing Long starting from 1
-- **Validation**: Simple check that `name` and `description` are present and not empty/blank
+- **Validation**: Simple check that `name` and `description` are present and not null/empty/blank
 - **No database**, no authentication, no pagination (kept minimal as per sample task)
 
 ## Hosted Demo
-Live URL: [https://your-app-name.onrender.com]  
-*(will be updated after deployment)*
+Live URL: https://item-manager-686w.onrender.com
 
-GitHub Repository: [https://github.com/your-username/item-manager] 
-*(optional — add if you push the code)*
+GitHub Repository: https://github.com/jagritirsharma/item-manager
 
 Questions or feedback? Feel free to contact.
 
