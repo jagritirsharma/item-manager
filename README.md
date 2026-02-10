@@ -109,5 +109,3 @@ GitHub Repository: https://github.com/jagritirsharma/item-manager
 Questions or feedback? Feel free to contact.
 
 Submitted by: Jagriti Sharma
-```
-
